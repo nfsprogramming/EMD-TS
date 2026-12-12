@@ -1,0 +1,40 @@
+# Version control & local backups
+.git/
+.gitignore
+*.bundle
+
+# Flutter / Dart caches and build outputs
+.dart_tool/
+.pub-cache/
+.pub/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+coverage/
+doc/api/
+
+# Native platform caches & build artifacts
+android/.gradle/
+android/app/debug/
+android/app/profile/
+android/app/release/
+android/.cxx/
+android/local.properties
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/ephemeral/
+
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+key.properties
+*.keystore
+*.jks
+
+# Logs, IDE & OS junk
+*.log
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
